@@ -1,0 +1,19 @@
+# Build artifacts
+bin/
+obj/
+*.o
+toolkit
+
+# MacOS specific
+.DS_Store
+*.dSYM/
+
+# IDE/Editor specific
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Temporary/Backup files
+*~
+*.bak
